@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.npz
+*.npy
+*.joblib
+*.dcm
+*.nii
+*.nii.gz
+*.zip
+data/
+captures/
