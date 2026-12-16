@@ -9,7 +9,7 @@ import joblib
 import numpy as np
 import pymust
 from scipy.integrate import cumulative_trapezoid
-from scipy.optimize import least_squares
+from scipy.optimize import least_squares, minimize_scalar
 from scipy.signal import butter, filtfilt, hilbert
 from scipy.special import expit
 
@@ -21,7 +21,7 @@ SIMULATED_EFFECTIVE_PRF_HZ = 3000.0  # Bench timing target, not a measured burst
 OMEGA = 2 * np.pi * SHEAR_FREQUENCY_HZ
 DENSITY_KG_M3 = 1000.0
 MODEL_PATH = Path(__file__).with_name("hosa_depth_weights.joblib")
-SCAN_METHODS = ("baseline", "robust", "ml")
+SCAN_METHODS = ("baseline", "robust", "ml", "waveform", "waveform-ml")
 TISSUE_MODELS = ("homogeneous", "heterogeneous")
 ROI_START_M = 0.025
 ROI_END_M = 0.065
@@ -362,6 +362,8 @@ class PhaseRows:
     amplitude: np.ndarray
     features: np.ndarray
     reference_phase: np.ndarray
+    waveforms: np.ndarray
+    prf: float
 
 
 @dataclass
@@ -373,6 +375,8 @@ class StiffnessResult:
     phase_error_rad: float | None = None
     depth_span_mm: float | None = None
     reason: str | None = None
+    waveform_coherence: float | None = None
+    phase_speed_m_s: float | None = None
 
 
 def prepare_phase_rows(velocity_map, depth_m, prf):
@@ -404,7 +408,10 @@ def prepare_phase_rows(velocity_map, depth_m, prf):
     deviation = np.abs(np.angle(np.exp(1j * (phase - reference_phase))))
     relative_amplitude = np.log(np.maximum(amplitude / np.median(amplitude), 1e-6))
     features = np.column_stack((coherence, relative_amplitude, deviation))
-    return PhaseRows(depth, phase, amplitude, features, reference_phase)
+    waveforms = velocity_map[viable].astype(np.float64)
+    waveforms -= waveforms.mean(axis=1, keepdims=True)
+    waveforms /= np.maximum(np.linalg.norm(waveforms, axis=1, keepdims=True), 1e-12)
+    return PhaseRows(depth, phase, amplitude, features, reference_phase, waveforms, prf)
 
 
 def weighted_line(depth, phase, weights):
@@ -435,12 +442,76 @@ def fit_phase(rows, method, model=None):
     return speed, residual, depth, weights
 
 
+def fit_waveform(rows, initial_weights):
+    """Align full motion traces and refine the travel time per metre."""
+    traces = rows.waveforms
+    time_index = np.arange(traces.shape[1])
+    distance = rows.depth_m - rows.depth_m[0]
+    # Keep enough samples in common to contain a 50 Hz cycle.
+    max_slowness = min(1 / 0.5, (len(time_index) - 1 - rows.prf / SHEAR_FREQUENCY_HZ)
+                       / (rows.prf * distance[-1]))
+    min_slowness = 1 / 6.0
+    if max_slowness <= min_slowness:
+        return None
+
+    def align(slowness):
+        index = time_index[None, :] + (rows.prf * slowness * distance)[:, None]
+        before = np.minimum(index.astype(int), len(time_index) - 2)
+        fraction = np.clip(index - before, 0, 1)
+        lower = np.take_along_axis(traces, before, axis=1)
+        upper = np.take_along_axis(traces, before + 1, axis=1)
+        return np.where(index <= time_index[-1], lower + fraction * (upper - lower), 0)
+
+    def score(slowness, weights):
+        # Keep the pre-shift normalization so missing samples contribute
+        # zero instead of amplifying the truncated traces.
+        coherent_trace = np.average(align(slowness), axis=0, weights=weights)
+        return float(np.dot(coherent_trace, coherent_trace))
+
+    grid = np.linspace(min_slowness, max_slowness, 120)
+
+    def search(weights):
+        scores = np.array([score(value, weights) for value in grid])
+        peak = int(np.argmax(scores))
+        bounds = (grid[max(0, peak - 1)], grid[min(len(grid) - 1, peak + 1)])
+        result = minimize_scalar(lambda value: -score(value, weights), bounds=bounds, method="bounded")
+        return float(result.x), float(-result.fun)
+
+    slowness, _ = search(initial_weights)
+    aligned = align(slowness)
+    # Compare each row to a template made from the other rows so it cannot
+    # boost its own reliability score.
+    template_sum = (initial_weights[:, None] * aligned).sum(axis=0)
+    other_rows = template_sum - initial_weights[:, None] * aligned
+    norm = np.linalg.norm(aligned, axis=1) * np.linalg.norm(other_rows, axis=1)
+    agreement = (aligned * other_rows).sum(axis=1) / np.maximum(norm, 1e-12)
+    weights = initial_weights * np.clip(agreement, 0.05, 1.0)
+    slowness, coherence = search(weights)
+    if slowness <= grid[1] or slowness >= grid[-2]:
+        return None
+    return 1 / slowness, coherence, weights
+
+
 def estimate_from_rows(rows, method, model=None, *, speed_scale=1.0, speed_offset=0.0):
     """Apply the fit, provisional quality checks, and optional phantom calibration."""
     if rows is None:
         return StiffnessResult("retake", reason="Too little coherent signal across depth.")
-    raw_speed, residual, depth, weights = fit_phase(rows, method, model)
+    phase_method = {"waveform": "robust", "waveform-ml": "ml"}.get(method, method)
+    raw_speed, residual, depth, weights = fit_phase(rows, phase_method, model)
     error = float(np.sqrt(np.average(residual**2, weights=weights)))
+    coherence, phase_speed = None, None
+    if method in ("waveform", "waveform-ml"):
+        fit = fit_waveform(rows, weights)
+        if fit is None:
+            return StiffnessResult("retake", reason="No supported waveform alignment within the speed search range.")
+        phase_speed = float(raw_speed)
+        raw_speed, coherence, weights = fit
+        if coherence < 0.25 or abs(phase_speed - raw_speed) > 0.25 * raw_speed:
+            return StiffnessResult(
+                "retake", phase_error_rad=error, waveform_coherence=coherence,
+                phase_speed_m_s=phase_speed if np.isfinite(phase_speed) else None,
+                reason="Weak waveform agreement or disagreement with the phase-speed check.",
+            )
     effective_rows = np.sum(weights)**2 / np.sum(weights**2)
     # Quantiles by weight detect cases where nearly all leverage is concentrated
     # in a short band even though the scan nominally covers a wider interval.
@@ -451,9 +522,11 @@ def estimate_from_rows(rows, method, model=None, *, speed_scale=1.0, speed_offse
         return StiffnessResult(
             "retake", phase_error_rad=error, depth_span_mm=span_mm,
             reason="Insufficient depth coverage or an inconsistent phase fit.",
+            waveform_coherence=coherence, phase_speed_m_s=phase_speed,
         )
     return StiffnessResult(
         "estimated", float(speed_to_kpa(speed)), float(speed), float(raw_speed), error, span_mm,
+        waveform_coherence=coherence, phase_speed_m_s=phase_speed,
     )
 
 
@@ -537,14 +610,14 @@ def train_and_evaluate_ml(samples=48, *, scatterers=400, model_path=MODEL_PATH, 
 
 
 def predict_stiffness(rf_matrix, fs, prf, model_bundle_path=MODEL_PATH, *,
-                      method="ml", fc=PROBE_CENTER_HZ, c=1540.0, speed_scale=1.0, speed_offset=0.0):
+                      method="waveform-ml", fc=PROBE_CENTER_HZ, c=1540.0, speed_scale=1.0, speed_offset=0.0):
     """Estimate stiffness from RF echoes, with optional calibration in m/s."""
     if method not in SCAN_METHODS:
         raise ValueError(f"Unknown estimation method: {method}")
     if not np.all(np.isfinite([speed_scale, speed_offset])) or speed_scale <= 0:
         raise ValueError("Speed calibration requires a positive scale and a finite offset.")
     model = None
-    if method == "ml":
+    if method in ("ml", "waveform-ml"):
         model = joblib.load(model_bundle_path)
         if model.get("version") != 1 or model.get("frequency_hz") != SHEAR_FREQUENCY_HZ:
             raise ValueError("Train a compatible depth-weight model using the train command.")
@@ -576,7 +649,7 @@ def main():
     measure = commands.add_parser("measure", help="Measure RF from a capture with known probe and timing settings.")
     measure.add_argument("scan", type=Path)
     measure.add_argument("--model", type=Path, default=MODEL_PATH)
-    measure.add_argument("--method", choices=SCAN_METHODS, default="ml")
+    measure.add_argument("--method", choices=SCAN_METHODS, default="waveform-ml")
     measure.add_argument("--fc", type=float, help="Transducer center frequency in Hz. Overrides capture metadata.")
     measure.add_argument("--sound-speed", type=float, default=1540.0, help="Longitudinal sound speed in m/s.")
     measure.add_argument("--speed-scale", type=float, default=1.0, help="Phantom calibration multiplier.")
