@@ -1,0 +1,784 @@
+{
+  "uniform_speed_m_s": 1.9796515308809728,
+  "results": [
+    {
+      "diameter_mm": 0,
+      "offset_mm": 0,
+      "receiver_depth_mm": 55.0,
+      "receiver_offsets_mm": [
+        -11.99999999999997,
+        4.163336342344337e-14,
+        12.000000000000052
+      ],
+      "squared_displacement_ratio": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "background_target_m_s": 2.0,
+      "phase_fits": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0376033926643773,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0376033926643773,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 2.0153206707175686,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 2.0153206707175686,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.0376033926643786,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.0376033926643786,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "diameter_mm": 0,
+      "offset_mm": 6,
+      "receiver_depth_mm": 55.0,
+      "receiver_offsets_mm": [
+        -11.99999999999997,
+        4.163336342344337e-14,
+        12.000000000000052
+      ],
+      "squared_displacement_ratio": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "background_target_m_s": 2.0,
+      "phase_fits": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0376033926643773,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0376033926643773,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 2.0153206707175686,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 2.0153206707175686,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.0376033926643786,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.0376033926643786,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "diameter_mm": 0,
+      "offset_mm": 12,
+      "receiver_depth_mm": 55.0,
+      "receiver_offsets_mm": [
+        -11.99999999999997,
+        4.163336342344337e-14,
+        12.000000000000052
+      ],
+      "squared_displacement_ratio": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "background_target_m_s": 2.0,
+      "phase_fits": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0376033926643773,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0376033926643773,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 2.0153206707175686,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 2.0153206707175686,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.0376033926643786,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.0376033926643786,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "diameter_mm": 8,
+      "offset_mm": 0,
+      "receiver_depth_mm": 55.0,
+      "receiver_offsets_mm": [
+        -11.99999999999997,
+        4.163336342344337e-14,
+        12.000000000000052
+      ],
+      "squared_displacement_ratio": [
+        0.7449556665114513,
+        0.9569163479808322,
+        0.741906687231408
+      ],
+      "background_target_m_s": 2.0,
+      "phase_fits": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0334730340067266,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0334730340067266,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 2.0415862767457833,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 2.028623625941212,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.0336680133860274,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.0336680133860274,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "diameter_mm": 8,
+      "offset_mm": 6,
+      "receiver_depth_mm": 55.0,
+      "receiver_offsets_mm": [
+        -11.99999999999997,
+        4.163336342344337e-14,
+        12.000000000000052
+      ],
+      "squared_displacement_ratio": [
+        0.8351937009037246,
+        0.8942528775595767,
+        0.8069495686542176
+      ],
+      "background_target_m_s": 2.0,
+      "phase_fits": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.062430095966609,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.062430095966609,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 1.9712786985091892,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 1.9712786985091892,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.000364909749719,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.000364909749719,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "diameter_mm": 8,
+      "offset_mm": 12,
+      "receiver_depth_mm": 55.0,
+      "receiver_offsets_mm": [
+        -11.99999999999997,
+        4.163336342344337e-14,
+        12.000000000000052
+      ],
+      "squared_displacement_ratio": [
+        0.9913413878545857,
+        0.7935230899050012,
+        0.8771086386813668
+      ],
+      "background_target_m_s": 2.0,
+      "phase_fits": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.070812213254686,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.070812213254686,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 1.9722603049358984,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 1.9722603049358984,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.013988657419399,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.019510123752764,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "diameter_mm": 12,
+      "offset_mm": 0,
+      "receiver_depth_mm": 55.0,
+      "receiver_offsets_mm": [
+        -11.99999999999997,
+        4.163336342344337e-14,
+        12.000000000000052
+      ],
+      "squared_displacement_ratio": [
+        0.6148126123421612,
+        0.8741666473372075,
+        0.6126772825662065
+      ],
+      "background_target_m_s": 2.0,
+      "phase_fits": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.052262221109402,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.052262221109402,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 2.00702078682173,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 2.0009583355705765,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.052586728474484,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.052586728474484,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "diameter_mm": 12,
+      "offset_mm": 6,
+      "receiver_depth_mm": 55.0,
+      "receiver_offsets_mm": [
+        -11.99999999999997,
+        4.163336342344337e-14,
+        12.000000000000052
+      ],
+      "squared_displacement_ratio": [
+        0.818215472302326,
+        0.7761742250334652,
+        0.6472861954629617
+      ],
+      "background_target_m_s": 2.0,
+      "phase_fits": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.119138902221793,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.119138902221793,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 1.9288633819392258,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 1.9303101671543668,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 1.9538284707999636,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 1.9538284707999636,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "diameter_mm": 12,
+      "offset_mm": 12,
+      "receiver_depth_mm": 55.0,
+      "receiver_offsets_mm": [
+        -11.99999999999997,
+        4.163336342344337e-14,
+        12.000000000000052
+      ],
+      "squared_displacement_ratio": [
+        1.0509486790167337,
+        0.6576323319404088,
+        0.7451172311770221
+      ],
+      "background_target_m_s": 2.0,
+      "phase_fits": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0918843661835593,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0918843661835593,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 1.9704842866903227,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 1.9704842866903227,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 1.970016723500041,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 1.9801537621078624,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "diameter_mm": 16,
+      "offset_mm": 0,
+      "receiver_depth_mm": 55.0,
+      "receiver_offsets_mm": [
+        -11.99999999999997,
+        4.163336342344337e-14,
+        12.000000000000052
+      ],
+      "squared_displacement_ratio": [
+        0.5274041055734773,
+        0.7849685635098259,
+        0.5264526550948223
+      ],
+      "background_target_m_s": 2.0,
+      "phase_fits": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0637421348519958,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0637421348519958,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": null,
+          "reason": "Weak or ambiguous outward wave across the measured frequencies."
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": null,
+          "reason": "Weak or ambiguous outward wave across the measured frequencies."
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.065775840538107,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.065775840538107,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "diameter_mm": 16,
+      "offset_mm": 6,
+      "receiver_depth_mm": 55.0,
+      "receiver_offsets_mm": [
+        -11.99999999999997,
+        4.163336342344337e-14,
+        12.000000000000052
+      ],
+      "squared_displacement_ratio": [
+        0.840963835066823,
+        0.6543246579433875,
+        0.49329384211996125
+      ],
+      "background_target_m_s": 2.0,
+      "phase_fits": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.1943582440191616,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.1943582440191616,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 2.0182462527619722,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 1.9271858896397158,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": null,
+          "reason": "Weak or ambiguous outward wave across the measured frequencies."
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 1.9157003664693013,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "diameter_mm": 16,
+      "offset_mm": 12,
+      "receiver_depth_mm": 55.0,
+      "receiver_offsets_mm": [
+        -11.99999999999997,
+        4.163336342344337e-14,
+        12.000000000000052
+      ],
+      "squared_displacement_ratio": [
+        1.1216541404557117,
+        0.5484351122160007,
+        0.6176562891820233
+      ],
+      "background_target_m_s": 2.0,
+      "phase_fits": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.1274169713765083,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.1274169713765083,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 1.975595358493875,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": 1.975595358493875,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": null,
+          "reason": "Weak or ambiguous outward wave across the measured frequencies."
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": null,
+          "reason": "Weak or ambiguous outward wave across the measured frequencies."
+        }
+      ]
+    }
+  ],
+  "mesh_check": [
+    {
+      "spacing_mm": 1.0,
+      "uniform_speed_m_s": 1.964185503295965,
+      "center_squared_displacement_ratio_at_55_mm": 0.7293722307716267,
+      "soft_inclusion_phase_recovery": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0581770842434723,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0581770842434723,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": null,
+          "reason": "Weak or ambiguous outward wave across the measured frequencies."
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": null,
+          "reason": "Weak or ambiguous outward wave across the measured frequencies."
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.0703281018629798,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.0703281018629798,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "spacing_mm": 0.5,
+      "uniform_speed_m_s": 1.9796515308809728,
+      "center_squared_displacement_ratio_at_55_mm": 0.7849685635098259,
+      "soft_inclusion_phase_recovery": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0609944416436603,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0609944416436603,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": null,
+          "reason": "Weak or ambiguous outward wave across the measured frequencies."
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": null,
+          "reason": "Weak or ambiguous outward wave across the measured frequencies."
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.063692125712341,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.063692125712341,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "spacing_mm": 0.25,
+      "uniform_speed_m_s": 1.9796515308809728,
+      "center_squared_displacement_ratio_at_55_mm": 0.7891414275981546,
+      "soft_inclusion_phase_recovery": [
+        {
+          "method": "fixed",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0654739426117086,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": -11.99999999999997,
+          "speed_m_s": 2.0654739426117086,
+          "reason": null
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": null,
+          "reason": "Weak or ambiguous outward wave across the measured frequencies."
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 4.163336342344337e-14,
+          "speed_m_s": null,
+          "reason": "Weak or ambiguous outward wave across the measured frequencies."
+        },
+        {
+          "method": "fixed",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.065961043261624,
+          "reason": null
+        },
+        {
+          "method": "known-inclusion-excluded",
+          "lateral_mm": 12.000000000000052,
+          "speed_m_s": 2.065961043261624,
+          "reason": null
+        }
+      ]
+    }
+  ]
+}

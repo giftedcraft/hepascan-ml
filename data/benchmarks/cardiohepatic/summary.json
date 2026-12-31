@@ -1,0 +1,43 @@
+{
+  "measurement_method": "spectral-consensus",
+  "training_rf_captures": 192,
+  "test_rf_captures": 80,
+  "test_rf_captures_with_reading": 39,
+  "test_virtual_cases": 160,
+  "test_virtual_cases_with_reading": 78,
+  "test_virtual_retakes": 82,
+  "experimental_threshold_kpa": 12,
+  "virtual_elevations_among_returned_cases": 37,
+  "uncorrected": {
+    "baseline_mae_kpa": 3.5371004472132066,
+    "within_2_kpa": 35,
+    "virtual_false_elevations": 15,
+    "virtual_missed_elevations": 0
+  },
+  "learned_stiffness_only": {
+    "baseline_mae_kpa": 2.0655730486419706,
+    "within_2_kpa": 44,
+    "virtual_false_elevations": 11,
+    "virtual_missed_elevations": 0
+  },
+  "learned_stiffness_and_simulated_flow": {
+    "assumed": {
+      "baseline_mae_kpa": 1.591396034840418,
+      "within_2_kpa": 52,
+      "virtual_false_elevations": 8,
+      "virtual_missed_elevations": 1
+    },
+    "weaker": {
+      "baseline_mae_kpa": 2.287546514673716,
+      "within_2_kpa": 44,
+      "virtual_false_elevations": 13,
+      "virtual_missed_elevations": 0
+    },
+    "no_link": {
+      "baseline_mae_kpa": 3.0433344020542474,
+      "within_2_kpa": 41,
+      "virtual_false_elevations": 15,
+      "virtual_missed_elevations": 0
+    }
+  }
+}

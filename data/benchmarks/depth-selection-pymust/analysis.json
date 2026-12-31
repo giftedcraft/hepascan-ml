@@ -1,0 +1,748 @@
+{
+  "tolerance_kpa": 2,
+  "reference_method": "waveform-ml",
+  "scans": 144,
+  "bootstrap_samples": 2000,
+  "groups": {
+    "all": {
+      "waveform-ml": {
+        "total": 144,
+        "accepted": 33,
+        "retakes": 111,
+        "within_tolerance": 16,
+        "accepted_outside_tolerance": 17,
+        "all_scan_success_rate": 0.1111111111111111,
+        "all_scan_success_rate_95ci": [
+          0.034722222222222224,
+          0.2013888888888889
+        ],
+        "accepted_mae_kpa": 3.135115674480797,
+        "accepted_speed_mae_m_s": 0.21705463421340776,
+        "accepted_speed_bias_percent": 10.478628688820756,
+        "all_scan_within_10_percent_speed": 17,
+        "retake_reasons": {
+          "Too little trackable echo across depth. Check contact and probe position, then retake.": 88,
+          "Insufficient depth coverage or an inconsistent phase fit.": 20,
+          "Weak waveform agreement or disagreement with the phase-speed check.": 3
+        }
+      },
+      "spectral-consensus": {
+        "total": 144,
+        "accepted": 64,
+        "retakes": 80,
+        "within_tolerance": 38,
+        "accepted_outside_tolerance": 26,
+        "all_scan_success_rate": 0.2638888888888889,
+        "all_scan_success_rate_95ci": [
+          0.1527777777777778,
+          0.3819444444444444
+        ],
+        "accepted_mae_kpa": 1.9858311798416854,
+        "accepted_speed_mae_m_s": 0.12462768069135532,
+        "accepted_speed_bias_percent": 2.2065651541363627,
+        "all_scan_within_10_percent_speed": 53,
+        "retake_reasons": {
+          "Spectral evidence is concentrated at too few depths.": 75,
+          "Weak or ambiguous outward wave across the measured frequencies.": 5
+        },
+        "paired_comparison": {
+          "new_successes": 25,
+          "lost_successes": 3,
+          "success_rate_change": 0.1527777777777778,
+          "success_rate_change_95ci": [
+            0.041666666666666664,
+            0.2569444444444444
+          ],
+          "jointly_accepted": 33,
+          "paired_mae_change_kpa": -1.7719731464551893
+        }
+      }
+    },
+    "artifact/large-vessel": {
+      "waveform-ml": {
+        "total": 72,
+        "accepted": 11,
+        "retakes": 61,
+        "within_tolerance": 6,
+        "accepted_outside_tolerance": 5,
+        "all_scan_success_rate": 0.08333333333333333,
+        "all_scan_success_rate_95ci": [
+          0.0,
+          0.20833333333333334
+        ],
+        "accepted_mae_kpa": 3.515394108774916,
+        "accepted_speed_mae_m_s": 0.21706967072600952,
+        "accepted_speed_bias_percent": 9.005611284504969,
+        "all_scan_within_10_percent_speed": 6,
+        "retake_reasons": {
+          "Too little trackable echo across depth. Check contact and probe position, then retake.": 44,
+          "Insufficient depth coverage or an inconsistent phase fit.": 14,
+          "Weak waveform agreement or disagreement with the phase-speed check.": 3
+        }
+      },
+      "spectral-consensus": {
+        "total": 72,
+        "accepted": 27,
+        "retakes": 45,
+        "within_tolerance": 22,
+        "accepted_outside_tolerance": 5,
+        "all_scan_success_rate": 0.3055555555555556,
+        "all_scan_success_rate_95ci": [
+          0.1388888888888889,
+          0.5
+        ],
+        "accepted_mae_kpa": 2.0224411930224027,
+        "accepted_speed_mae_m_s": 0.10832753828895451,
+        "accepted_speed_bias_percent": 0.05423704830006562,
+        "all_scan_within_10_percent_speed": 24,
+        "retake_reasons": {
+          "Spectral evidence is concentrated at too few depths.": 41,
+          "Weak or ambiguous outward wave across the measured frequencies.": 4
+        },
+        "paired_comparison": {
+          "new_successes": 16,
+          "lost_successes": 0,
+          "success_rate_change": 0.2222222222222222,
+          "success_rate_change_95ci": [
+            0.08333333333333333,
+            0.3888888888888889
+          ],
+          "jointly_accepted": 11,
+          "paired_mae_change_kpa": -2.7113411098464946
+        }
+      }
+    },
+    "capsule-depth/25-to-below-35-mm": {
+      "waveform-ml": {
+        "total": 45,
+        "accepted": 10,
+        "retakes": 35,
+        "within_tolerance": 3,
+        "accepted_outside_tolerance": 7,
+        "all_scan_success_rate": 0.06666666666666667,
+        "all_scan_success_rate_95ci": [
+          0.0,
+          0.2
+        ],
+        "accepted_mae_kpa": 2.547424119346939,
+        "accepted_speed_mae_m_s": 0.22106306371376055,
+        "accepted_speed_bias_percent": 13.050785574528797,
+        "all_scan_within_10_percent_speed": 4,
+        "retake_reasons": {
+          "Too little trackable echo across depth. Check contact and probe position, then retake.": 26,
+          "Insufficient depth coverage or an inconsistent phase fit.": 9
+        }
+      },
+      "spectral-consensus": {
+        "total": 45,
+        "accepted": 17,
+        "retakes": 28,
+        "within_tolerance": 8,
+        "accepted_outside_tolerance": 9,
+        "all_scan_success_rate": 0.17777777777777778,
+        "all_scan_success_rate_95ci": [
+          0.022222222222222223,
+          0.37777777777777777
+        ],
+        "accepted_mae_kpa": 1.7091052421710828,
+        "accepted_speed_mae_m_s": 0.13550256502294863,
+        "accepted_speed_bias_percent": 7.250621279679332,
+        "all_scan_within_10_percent_speed": 10,
+        "retake_reasons": {
+          "Spectral evidence is concentrated at too few depths.": 25,
+          "Weak or ambiguous outward wave across the measured frequencies.": 3
+        },
+        "paired_comparison": {
+          "new_successes": 5,
+          "lost_successes": 0,
+          "success_rate_change": 0.1111111111111111,
+          "success_rate_change_95ci": [
+            0.0,
+            0.26666666666666666
+          ],
+          "jointly_accepted": 10,
+          "paired_mae_change_kpa": -0.6539183007753191
+        }
+      }
+    },
+    "capsule-depth/35-mm-or-more": {
+      "waveform-ml": {
+        "total": 36,
+        "accepted": 11,
+        "retakes": 25,
+        "within_tolerance": 1,
+        "accepted_outside_tolerance": 10,
+        "all_scan_success_rate": 0.027777777777777776,
+        "all_scan_success_rate_95ci": [
+          0.0,
+          0.08333333333333333
+        ],
+        "accepted_mae_kpa": 6.01953089842417,
+        "accepted_speed_mae_m_s": 0.3506002868577547,
+        "accepted_speed_bias_percent": 13.543240530460007,
+        "all_scan_within_10_percent_speed": 3,
+        "retake_reasons": {
+          "Insufficient depth coverage or an inconsistent phase fit.": 4,
+          "Too little trackable echo across depth. Check contact and probe position, then retake.": 21
+        }
+      },
+      "spectral-consensus": {
+        "total": 36,
+        "accepted": 22,
+        "retakes": 14,
+        "within_tolerance": 15,
+        "accepted_outside_tolerance": 7,
+        "all_scan_success_rate": 0.4166666666666667,
+        "all_scan_success_rate_95ci": [
+          0.16666666666666666,
+          0.6666666666666666
+        ],
+        "accepted_mae_kpa": 1.675893416099633,
+        "accepted_speed_mae_m_s": 0.10015444031703566,
+        "accepted_speed_bias_percent": 3.603127212595676,
+        "all_scan_within_10_percent_speed": 21,
+        "retake_reasons": {
+          "Spectral evidence is concentrated at too few depths.": 12,
+          "Weak or ambiguous outward wave across the measured frequencies.": 2
+        },
+        "paired_comparison": {
+          "new_successes": 14,
+          "lost_successes": 0,
+          "success_rate_change": 0.3888888888888889,
+          "success_rate_change_95ci": [
+            0.16666666666666666,
+            0.6388888888888888
+          ],
+          "jointly_accepted": 11,
+          "paired_mae_change_kpa": -4.768219106007948
+        }
+      }
+    },
+    "capsule-depth/below-25-mm": {
+      "waveform-ml": {
+        "total": 63,
+        "accepted": 12,
+        "retakes": 51,
+        "within_tolerance": 12,
+        "accepted_outside_tolerance": 0,
+        "all_scan_success_rate": 0.19047619047619047,
+        "all_scan_success_rate_95ci": [
+          0.047619047619047616,
+          0.38095238095238093
+        ],
+        "accepted_mae_kpa": 0.9808113484775882,
+        "accepted_speed_mae_m_s": 0.09129742803912916,
+        "accepted_speed_bias_percent": 5.525937095894746,
+        "all_scan_within_10_percent_speed": 10,
+        "retake_reasons": {
+          "Too little trackable echo across depth. Check contact and probe position, then retake.": 41,
+          "Insufficient depth coverage or an inconsistent phase fit.": 7,
+          "Weak waveform agreement or disagreement with the phase-speed check.": 3
+        }
+      },
+      "spectral-consensus": {
+        "total": 63,
+        "accepted": 25,
+        "retakes": 38,
+        "within_tolerance": 15,
+        "accepted_outside_tolerance": 10,
+        "all_scan_success_rate": 0.23809523809523808,
+        "all_scan_success_rate_95ci": [
+          0.047619047619047616,
+          0.42857142857142855
+        ],
+        "accepted_mae_kpa": 2.446750049550702,
+        "accepted_speed_mae_m_s": 0.1387692108752732,
+        "accepted_speed_bias_percent": -2.452367622677052,
+        "all_scan_within_10_percent_speed": 22,
+        "retake_reasons": {
+          "Spectral evidence is concentrated at too few depths.": 38
+        },
+        "paired_comparison": {
+          "new_successes": 6,
+          "lost_successes": 3,
+          "success_rate_change": 0.047619047619047616,
+          "success_rate_change_95ci": [
+            -0.09523809523809523,
+            0.19047619047619047
+          ],
+          "jointly_accepted": 12,
+          "paired_mae_change_kpa": 0.04287327840161422
+        }
+      }
+    },
+    "rheology/kelvin-voigt": {
+      "waveform-ml": {
+        "total": 144,
+        "accepted": 33,
+        "retakes": 111,
+        "within_tolerance": 16,
+        "accepted_outside_tolerance": 17,
+        "all_scan_success_rate": 0.1111111111111111,
+        "all_scan_success_rate_95ci": [
+          0.03454861111111112,
+          0.2152777777777778
+        ],
+        "accepted_mae_kpa": 3.135115674480797,
+        "accepted_speed_mae_m_s": 0.21705463421340776,
+        "accepted_speed_bias_percent": 10.478628688820756,
+        "all_scan_within_10_percent_speed": 17,
+        "retake_reasons": {
+          "Too little trackable echo across depth. Check contact and probe position, then retake.": 88,
+          "Insufficient depth coverage or an inconsistent phase fit.": 20,
+          "Weak waveform agreement or disagreement with the phase-speed check.": 3
+        }
+      },
+      "spectral-consensus": {
+        "total": 144,
+        "accepted": 64,
+        "retakes": 80,
+        "within_tolerance": 38,
+        "accepted_outside_tolerance": 26,
+        "all_scan_success_rate": 0.2638888888888889,
+        "all_scan_success_rate_95ci": [
+          0.14583333333333334,
+          0.375
+        ],
+        "accepted_mae_kpa": 1.9858311798416854,
+        "accepted_speed_mae_m_s": 0.12462768069135532,
+        "accepted_speed_bias_percent": 2.2065651541363627,
+        "all_scan_within_10_percent_speed": 53,
+        "retake_reasons": {
+          "Spectral evidence is concentrated at too few depths.": 75,
+          "Weak or ambiguous outward wave across the measured frequencies.": 5
+        },
+        "paired_comparison": {
+          "new_successes": 25,
+          "lost_successes": 3,
+          "success_rate_change": 0.1527777777777778,
+          "success_rate_change_95ci": [
+            0.04861111111111111,
+            0.2708333333333333
+          ],
+          "jointly_accepted": 33,
+          "paired_mae_change_kpa": -1.7719731464551893
+        }
+      }
+    },
+    "scenario/approximate-capsule": {
+      "waveform-ml": {
+        "total": 48,
+        "accepted": 11,
+        "retakes": 37,
+        "within_tolerance": 5,
+        "accepted_outside_tolerance": 6,
+        "all_scan_success_rate": 0.10416666666666667,
+        "all_scan_success_rate_95ci": [
+          0.04532171904181409,
+          0.2216742169438593
+        ],
+        "accepted_mae_kpa": 3.153560306532548,
+        "accepted_speed_mae_m_s": 0.22198846611914583,
+        "accepted_speed_bias_percent": 10.895316186125529,
+        "all_scan_within_10_percent_speed": 5,
+        "retake_reasons": {
+          "Too little trackable echo across depth. Check contact and probe position, then retake.": 29,
+          "Insufficient depth coverage or an inconsistent phase fit.": 7,
+          "Weak waveform agreement or disagreement with the phase-speed check.": 1
+        }
+      },
+      "spectral-consensus": {
+        "total": 48,
+        "accepted": 19,
+        "retakes": 29,
+        "within_tolerance": 13,
+        "accepted_outside_tolerance": 6,
+        "all_scan_success_rate": 0.2708333333333333,
+        "all_scan_success_rate_95ci": [
+          0.16565957627456673,
+          0.409969649822402
+        ],
+        "accepted_mae_kpa": 1.8287058600946082,
+        "accepted_speed_mae_m_s": 0.11865853980746212,
+        "accepted_speed_bias_percent": 2.225160018003249,
+        "all_scan_within_10_percent_speed": 16,
+        "retake_reasons": {
+          "Spectral evidence is concentrated at too few depths.": 26,
+          "Weak or ambiguous outward wave across the measured frequencies.": 3
+        },
+        "paired_comparison": {
+          "new_successes": 9,
+          "lost_successes": 1,
+          "success_rate_change": 0.16666666666666666,
+          "success_rate_change_95ci": [
+            0.041666666666666664,
+            0.2916666666666667
+          ],
+          "jointly_accepted": 11,
+          "paired_mae_change_kpa": -1.8981052179815343
+        }
+      }
+    },
+    "scenario/fixed-window": {
+      "waveform-ml": {
+        "total": 48,
+        "accepted": 12,
+        "retakes": 36,
+        "within_tolerance": 6,
+        "accepted_outside_tolerance": 6,
+        "all_scan_success_rate": 0.125,
+        "all_scan_success_rate_95ci": [
+          0.05857051438572096,
+          0.24700458286386429
+        ],
+        "accepted_mae_kpa": 3.007062072683887,
+        "accepted_speed_mae_m_s": 0.19931082291505284,
+        "accepted_speed_bias_percent": 9.078091360765692,
+        "all_scan_within_10_percent_speed": 7,
+        "retake_reasons": {
+          "Too little trackable echo across depth. Check contact and probe position, then retake.": 28,
+          "Insufficient depth coverage or an inconsistent phase fit.": 7,
+          "Weak waveform agreement or disagreement with the phase-speed check.": 1
+        }
+      },
+      "spectral-consensus": {
+        "total": 48,
+        "accepted": 26,
+        "retakes": 22,
+        "within_tolerance": 14,
+        "accepted_outside_tolerance": 12,
+        "all_scan_success_rate": 0.2916666666666667,
+        "all_scan_success_rate_95ci": [
+          0.18241578926516777,
+          0.431792598095713
+        ],
+        "accepted_mae_kpa": 2.1255011653381817,
+        "accepted_speed_mae_m_s": 0.13134104240114278,
+        "accepted_speed_bias_percent": 2.3345740158549955,
+        "all_scan_within_10_percent_speed": 21,
+        "retake_reasons": {
+          "Spectral evidence is concentrated at too few depths.": 21,
+          "Weak or ambiguous outward wave across the measured frequencies.": 1
+        },
+        "paired_comparison": {
+          "new_successes": 9,
+          "lost_successes": 1,
+          "success_rate_change": 0.16666666666666666,
+          "success_rate_change_95ci": [
+            0.041666666666666664,
+            0.29218749999999716
+          ],
+          "jointly_accepted": 12,
+          "paired_mae_change_kpa": -1.5453192329730232
+        }
+      }
+    },
+    "scenario/known-capsule": {
+      "waveform-ml": {
+        "total": 48,
+        "accepted": 10,
+        "retakes": 38,
+        "within_tolerance": 5,
+        "accepted_outside_tolerance": 5,
+        "all_scan_success_rate": 0.10416666666666667,
+        "all_scan_success_rate_95ci": [
+          0.04532171904181409,
+          0.2216742169438593
+        ],
+        "accepted_mae_kpa": 3.268490901380164,
+        "accepted_speed_mae_m_s": 0.2329199926751219,
+        "accepted_speed_bias_percent": 11.700917235451588,
+        "all_scan_within_10_percent_speed": 5,
+        "retake_reasons": {
+          "Too little trackable echo across depth. Check contact and probe position, then retake.": 31,
+          "Insufficient depth coverage or an inconsistent phase fit.": 6,
+          "Weak waveform agreement or disagreement with the phase-speed check.": 1
+        }
+      },
+      "spectral-consensus": {
+        "total": 48,
+        "accepted": 19,
+        "retakes": 29,
+        "within_tolerance": 11,
+        "accepted_outside_tolerance": 8,
+        "all_scan_success_rate": 0.22916666666666666,
+        "all_scan_success_rate_95ci": [
+          0.1330782626691144,
+          0.36539264090003054
+        ],
+        "accepted_mae_kpa": 1.9518291510146104,
+        "accepted_speed_mae_m_s": 0.12141011607764468,
+        "accepted_speed_bias_percent": 2.0128002689702966,
+        "all_scan_within_10_percent_speed": 16,
+        "retake_reasons": {
+          "Spectral evidence is concentrated at too few depths.": 28,
+          "Weak or ambiguous outward wave across the measured frequencies.": 1
+        },
+        "paired_comparison": {
+          "new_successes": 7,
+          "lost_successes": 1,
+          "success_rate_change": 0.125,
+          "success_rate_change_95ci": [
+            0.020833333333333332,
+            0.22916666666666666
+          ],
+          "jointly_accepted": 10,
+          "paired_mae_change_kpa": -1.90521256395481
+        }
+      }
+    },
+    "stiffness/00-to-below-10-kPa": {
+      "waveform-ml": {
+        "total": 36,
+        "accepted": 12,
+        "retakes": 24,
+        "within_tolerance": 9,
+        "accepted_outside_tolerance": 3,
+        "all_scan_success_rate": 0.25,
+        "all_scan_success_rate_95ci": [
+          0.0,
+          0.5
+        ],
+        "accepted_mae_kpa": 1.6131436003325028,
+        "accepted_speed_mae_m_s": 0.16952122641336334,
+        "accepted_speed_bias_percent": 11.620941030517423,
+        "all_scan_within_10_percent_speed": 7,
+        "retake_reasons": {
+          "Too little trackable echo across depth. Check contact and probe position, then retake.": 21,
+          "Insufficient depth coverage or an inconsistent phase fit.": 3
+        }
+      },
+      "spectral-consensus": {
+        "total": 36,
+        "accepted": 13,
+        "retakes": 23,
+        "within_tolerance": 10,
+        "accepted_outside_tolerance": 3,
+        "all_scan_success_rate": 0.2777777777777778,
+        "all_scan_success_rate_95ci": [
+          0.05555555555555555,
+          0.5277777777777778
+        ],
+        "accepted_mae_kpa": 1.0060321870680624,
+        "accepted_speed_mae_m_s": 0.10666972082561708,
+        "accepted_speed_bias_percent": 7.251465554653753,
+        "all_scan_within_10_percent_speed": 10,
+        "retake_reasons": {
+          "Spectral evidence is concentrated at too few depths.": 23
+        },
+        "paired_comparison": {
+          "new_successes": 1,
+          "lost_successes": 0,
+          "success_rate_change": 0.027777777777777776,
+          "success_rate_change_95ci": [
+            0.0,
+            0.08333333333333333
+          ],
+          "jointly_accepted": 12,
+          "paired_mae_change_kpa": -0.6212952039973937
+        }
+      }
+    },
+    "stiffness/10-to-below-20-kPa": {
+      "waveform-ml": {
+        "total": 54,
+        "accepted": 15,
+        "retakes": 39,
+        "within_tolerance": 7,
+        "accepted_outside_tolerance": 8,
+        "all_scan_success_rate": 0.12962962962962962,
+        "all_scan_success_rate_95ci": [
+          0.0,
+          0.2962962962962963
+        ],
+        "accepted_mae_kpa": 2.59535685639493,
+        "accepted_speed_mae_m_s": 0.18322573476756202,
+        "accepted_speed_bias_percent": 8.358990033008281,
+        "all_scan_within_10_percent_speed": 9,
+        "retake_reasons": {
+          "Too little trackable echo across depth. Check contact and probe position, then retake.": 34,
+          "Insufficient depth coverage or an inconsistent phase fit.": 5
+        }
+      },
+      "spectral-consensus": {
+        "total": 54,
+        "accepted": 22,
+        "retakes": 32,
+        "within_tolerance": 13,
+        "accepted_outside_tolerance": 9,
+        "all_scan_success_rate": 0.24074074074074073,
+        "all_scan_success_rate_95ci": [
+          0.07407407407407407,
+          0.4444444444444444
+        ],
+        "accepted_mae_kpa": 1.621406913254946,
+        "accepted_speed_mae_m_s": 0.11605435824571461,
+        "accepted_speed_bias_percent": 2.868855323814647,
+        "all_scan_within_10_percent_speed": 17,
+        "retake_reasons": {
+          "Spectral evidence is concentrated at too few depths.": 29,
+          "Weak or ambiguous outward wave across the measured frequencies.": 3
+        },
+        "paired_comparison": {
+          "new_successes": 9,
+          "lost_successes": 3,
+          "success_rate_change": 0.1111111111111111,
+          "success_rate_change_95ci": [
+            -0.07453703703703701,
+            0.2962962962962963
+          ],
+          "jointly_accepted": 15,
+          "paired_mae_change_kpa": -1.1499005039847916
+        }
+      }
+    },
+    "stiffness/20-to-below-30-kPa": {
+      "waveform-ml": {
+        "total": 24,
+        "accepted": 6,
+        "retakes": 18,
+        "within_tolerance": 0,
+        "accepted_outside_tolerance": 6,
+        "all_scan_success_rate": 0.0,
+        "all_scan_success_rate_95ci": [
+          0.0,
+          0.0
+        ],
+        "accepted_mae_kpa": 7.5284568679920545,
+        "accepted_speed_mae_m_s": 0.39669369842811114,
+        "accepted_speed_bias_percent": 13.493100644958615,
+        "all_scan_within_10_percent_speed": 1,
+        "retake_reasons": {
+          "Too little trackable echo across depth. Check contact and probe position, then retake.": 11,
+          "Insufficient depth coverage or an inconsistent phase fit.": 7
+        }
+      },
+      "spectral-consensus": {
+        "total": 24,
+        "accepted": 12,
+        "retakes": 12,
+        "within_tolerance": 7,
+        "accepted_outside_tolerance": 5,
+        "all_scan_success_rate": 0.2916666666666667,
+        "all_scan_success_rate_95ci": [
+          0.0,
+          0.625
+        ],
+        "accepted_mae_kpa": 1.44830493568935,
+        "accepted_speed_mae_m_s": 0.08254864539144517,
+        "accepted_speed_bias_percent": 2.8914790176140754,
+        "all_scan_within_10_percent_speed": 12,
+        "retake_reasons": {
+          "Spectral evidence is concentrated at too few depths.": 12
+        },
+        "paired_comparison": {
+          "new_successes": 7,
+          "lost_successes": 0,
+          "success_rate_change": 0.2916666666666667,
+          "success_rate_change_95ci": [
+            0.0,
+            0.625
+          ],
+          "jointly_accepted": 6,
+          "paired_mae_change_kpa": -5.628510637546776
+        }
+      }
+    },
+    "stiffness/30-to-below-40-kPa": {
+      "waveform-ml": {
+        "total": 30,
+        "accepted": 0,
+        "retakes": 30,
+        "within_tolerance": 0,
+        "accepted_outside_tolerance": 0,
+        "all_scan_success_rate": 0.0,
+        "all_scan_success_rate_95ci": [
+          0.0,
+          0.0
+        ],
+        "accepted_mae_kpa": null,
+        "retake_reasons": {
+          "Too little trackable echo across depth. Check contact and probe position, then retake.": 22,
+          "Insufficient depth coverage or an inconsistent phase fit.": 5,
+          "Weak waveform agreement or disagreement with the phase-speed check.": 3
+        }
+      },
+      "spectral-consensus": {
+        "total": 30,
+        "accepted": 17,
+        "retakes": 13,
+        "within_tolerance": 8,
+        "accepted_outside_tolerance": 9,
+        "all_scan_success_rate": 0.26666666666666666,
+        "all_scan_success_rate_95ci": [
+          0.06666666666666667,
+          0.5333333333333333
+        ],
+        "accepted_mae_kpa": 3.5861273975354155,
+        "accepted_speed_mae_m_s": 0.17915797455356797,
+        "accepted_speed_bias_percent": -2.991849863591922,
+        "all_scan_within_10_percent_speed": 14,
+        "retake_reasons": {
+          "Spectral evidence is concentrated at too few depths.": 11,
+          "Weak or ambiguous outward wave across the measured frequencies.": 2
+        },
+        "paired_comparison": {
+          "new_successes": 8,
+          "lost_successes": 0,
+          "success_rate_change": 0.26666666666666666,
+          "success_rate_change_95ci": [
+            0.06666666666666667,
+            0.5
+          ],
+          "jointly_accepted": 0,
+          "paired_mae_change_kpa": null
+        }
+      }
+    }
+  },
+  "paired_acquisition": {
+    "baseline": "fixed-window",
+    "settings": {
+      "known-capsule": {
+        "waveform-ml": {
+          "paired_captures": 48,
+          "new_successes": 0,
+          "lost_successes": 1,
+          "success_rate_change": -0.020833333333333332,
+          "success_rate_change_95ci": [
+            -0.0625,
+            0.0
+          ]
+        },
+        "spectral-consensus": {
+          "paired_captures": 48,
+          "new_successes": 0,
+          "lost_successes": 3,
+          "success_rate_change": -0.0625,
+          "success_rate_change_95ci": [
+            -0.1255208333333333,
+            0.0
+          ]
+        }
+      },
+      "approximate-capsule": {
+        "waveform-ml": {
+          "paired_captures": 48,
+          "new_successes": 0,
+          "lost_successes": 1,
+          "success_rate_change": -0.020833333333333332,
+          "success_rate_change_95ci": [
+            -0.0625,
+            0.0
+          ]
+        },
+        "spectral-consensus": {
+          "paired_captures": 48,
+          "new_successes": 2,
+          "lost_successes": 3,
+          "success_rate_change": -0.020833333333333332,
+          "success_rate_change_95ci": [
+            -0.125,
+            0.0625
+          ]
+        }
+      }
+    }
+  }
+}

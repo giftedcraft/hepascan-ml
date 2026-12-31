@@ -1,0 +1,50 @@
+{
+  "planned_targets": 64,
+  "completed_targets": 64,
+  "methods": {
+    "spectral": {
+      "frequency_results": {
+        "35": {
+          "accepted": 9,
+          "retakes": 55,
+          "accepted_mae_m_s": 0.03988303345505141
+        },
+        "50": {
+          "accepted": 27,
+          "retakes": 37,
+          "accepted_mae_m_s": 0.05545484508174496
+        },
+        "75": {
+          "accepted": 37,
+          "retakes": 27,
+          "accepted_mae_m_s": 0.08068860871482696
+        }
+      },
+      "both_endpoints_returned": 9,
+      "dispersion_index_mae": 0.020901408529114634,
+      "direction_correct": 8
+    },
+    "spectral-consensus": {
+      "frequency_results": {
+        "35": {
+          "accepted": 49,
+          "retakes": 15,
+          "accepted_mae_m_s": 0.07811349543953648
+        },
+        "50": {
+          "accepted": 51,
+          "retakes": 13,
+          "accepted_mae_m_s": 0.08243909245507407
+        },
+        "75": {
+          "accepted": 47,
+          "retakes": 17,
+          "accepted_mae_m_s": 0.09218861704253932
+        }
+      },
+      "both_endpoints_returned": 45,
+      "dispersion_index_mae": 0.019619794731620416,
+      "direction_correct": 44
+    }
+  }
+}

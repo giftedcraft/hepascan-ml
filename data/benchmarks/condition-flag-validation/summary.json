@@ -1,0 +1,213 @@
+{
+  "clinical_scope": "Counts describe changes in diagnosed patients after treatment or during follow-up. The public pairs do not form a matched clinical screening cohort.",
+  "control_scope": "Held-out RF simulations with an unchanged physical stiffness reference. These controls do not measure human specificity or HOSA device repeatability.",
+  "condition_specific_accuracy": "Unavailable for hepatitis, hepatic congestion, and bile duct obstruction on HOSA.",
+  "repeatability_reference": {
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43013739/",
+    "scope": "Clinical same-day repeatability varies with stiffness and setting. The study does not calibrate HOSA."
+  },
+  "limit_sweep": [
+    {
+      "illustrative_limit_kpa": 1,
+      "public_repeat_readings": [
+        {
+          "published_condition": "Bile duct obstruction",
+          "source": "https://doi.org/10.1002/hep.22577",
+          "source_location": "Table 1, before and after drainage",
+          "published_pairs": 15,
+          "generic_change_alerts": 11
+        },
+        {
+          "published_condition": "Autoimmune hepatitis",
+          "source": "https://scielo.pt/scielo.php?pid=S2341-45452023000800023&script=sci_arttext",
+          "source_location": "Single case, one month and one year after biochemical remission",
+          "published_pairs": 1,
+          "generic_change_alerts": 1
+        },
+        {
+          "published_condition": "Cardiac-related liver congestion",
+          "source": "https://doi.org/10.1186/s13019-026-04361-w",
+          "source_location": "Single case, before surgery for constrictive pericarditis and at follow-up",
+          "published_pairs": 1,
+          "generic_change_alerts": 1
+        }
+      ],
+      "stable_simulated_controls": {
+        "pairs": 8,
+        "complete_pairs": 6,
+        "retake_pairs": 2,
+        "false_change_alerts": 1
+      }
+    },
+    {
+      "illustrative_limit_kpa": 2,
+      "public_repeat_readings": [
+        {
+          "published_condition": "Bile duct obstruction",
+          "source": "https://doi.org/10.1002/hep.22577",
+          "source_location": "Table 1, before and after drainage",
+          "published_pairs": 15,
+          "generic_change_alerts": 11
+        },
+        {
+          "published_condition": "Autoimmune hepatitis",
+          "source": "https://scielo.pt/scielo.php?pid=S2341-45452023000800023&script=sci_arttext",
+          "source_location": "Single case, one month and one year after biochemical remission",
+          "published_pairs": 1,
+          "generic_change_alerts": 1
+        },
+        {
+          "published_condition": "Cardiac-related liver congestion",
+          "source": "https://doi.org/10.1186/s13019-026-04361-w",
+          "source_location": "Single case, before surgery for constrictive pericarditis and at follow-up",
+          "published_pairs": 1,
+          "generic_change_alerts": 1
+        }
+      ],
+      "stable_simulated_controls": {
+        "pairs": 8,
+        "complete_pairs": 6,
+        "retake_pairs": 2,
+        "false_change_alerts": 0
+      }
+    },
+    {
+      "illustrative_limit_kpa": 4,
+      "public_repeat_readings": [
+        {
+          "published_condition": "Bile duct obstruction",
+          "source": "https://doi.org/10.1002/hep.22577",
+          "source_location": "Table 1, before and after drainage",
+          "published_pairs": 15,
+          "generic_change_alerts": 7
+        },
+        {
+          "published_condition": "Autoimmune hepatitis",
+          "source": "https://scielo.pt/scielo.php?pid=S2341-45452023000800023&script=sci_arttext",
+          "source_location": "Single case, one month and one year after biochemical remission",
+          "published_pairs": 1,
+          "generic_change_alerts": 1
+        },
+        {
+          "published_condition": "Cardiac-related liver congestion",
+          "source": "https://doi.org/10.1186/s13019-026-04361-w",
+          "source_location": "Single case, before surgery for constrictive pericarditis and at follow-up",
+          "published_pairs": 1,
+          "generic_change_alerts": 1
+        }
+      ],
+      "stable_simulated_controls": {
+        "pairs": 8,
+        "complete_pairs": 6,
+        "retake_pairs": 2,
+        "false_change_alerts": 0
+      }
+    },
+    {
+      "illustrative_limit_kpa": 6,
+      "public_repeat_readings": [
+        {
+          "published_condition": "Bile duct obstruction",
+          "source": "https://doi.org/10.1002/hep.22577",
+          "source_location": "Table 1, before and after drainage",
+          "published_pairs": 15,
+          "generic_change_alerts": 4
+        },
+        {
+          "published_condition": "Autoimmune hepatitis",
+          "source": "https://scielo.pt/scielo.php?pid=S2341-45452023000800023&script=sci_arttext",
+          "source_location": "Single case, one month and one year after biochemical remission",
+          "published_pairs": 1,
+          "generic_change_alerts": 0
+        },
+        {
+          "published_condition": "Cardiac-related liver congestion",
+          "source": "https://doi.org/10.1186/s13019-026-04361-w",
+          "source_location": "Single case, before surgery for constrictive pericarditis and at follow-up",
+          "published_pairs": 1,
+          "generic_change_alerts": 1
+        }
+      ],
+      "stable_simulated_controls": {
+        "pairs": 8,
+        "complete_pairs": 6,
+        "retake_pairs": 2,
+        "false_change_alerts": 0
+      }
+    }
+  ],
+  "clinical_portal_threshold_reference": {
+    "analysis": "Reanalysis of publicly reported cohort counts measured with clinical elastography",
+    "flag_stiffness_at_or_above_kpa": 25,
+    "reference_hvpg_at_or_above_mmhg": 10,
+    "scope": "Cohort results apply to the single-reading rule on clinical elastography.",
+    "cohorts": [
+      {
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8569849/",
+        "cohort": "Suspected compensated advanced chronic liver disease",
+        "patients": 76,
+        "readings_at_or_above_threshold": 29,
+        "reference_confirmed_cases": 40,
+        "true_positive": 25,
+        "false_positive": 4,
+        "true_negative": 32,
+        "false_negative": 15,
+        "sensitivity": 0.625,
+        "specificity": 0.8888888888888888,
+        "positive_predictive_value": 0.8620689655172413,
+        "negative_predictive_value": 0.6808510638297872,
+        "wilson_95_percent_intervals": {
+          "sensitivity": [
+            0.4703243913730111,
+            0.7577702083276672
+          ],
+          "specificity": [
+            0.7468519140963514,
+            0.9559335969968434
+          ],
+          "positive_predictive_value": [
+            0.6944100627964798,
+            0.9450256003588804
+          ],
+          "negative_predictive_value": [
+            0.5383265689689715,
+            0.7960462125036255
+          ]
+        }
+      },
+      {
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696973/",
+        "cohort": "Compensated advanced chronic liver disease with hepatocellular carcinoma",
+        "patients": 164,
+        "readings_at_or_above_threshold": 63,
+        "reference_confirmed_cases": 76,
+        "true_positive": 47,
+        "false_positive": 16,
+        "true_negative": 72,
+        "false_negative": 29,
+        "sensitivity": 0.618421052631579,
+        "specificity": 0.8181818181818182,
+        "positive_predictive_value": 0.746031746031746,
+        "negative_predictive_value": 0.7128712871287128,
+        "wilson_95_percent_intervals": {
+          "sensitivity": [
+            0.5060175500135465,
+            0.7194292324710262
+          ],
+          "specificity": [
+            0.7248774097917624,
+            0.8848690023305791
+          ],
+          "positive_predictive_value": [
+            0.6265881256339354,
+            0.8371958872667884
+          ],
+          "negative_predictive_value": [
+            0.6181195096913986,
+            0.7920235814452964
+          ]
+        }
+      }
+    ]
+  }
+}

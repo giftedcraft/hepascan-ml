@@ -1,0 +1,124 @@
+{
+  "scope": "Descriptive check of change alerts on published pairs. No disease-specific accuracy or screening estimate.",
+  "illustrative_change_limit_kpa": 2,
+  "cohorts_and_cases": [
+    {
+      "published_condition": "Bile duct obstruction",
+      "source": "https://doi.org/10.1002/hep.22577",
+      "source_location": "Table 1, before and after drainage",
+      "published_pairs": 15,
+      "generic_change_alerts": 11,
+      "stiffness_pairs_kpa": [
+        [
+          15.6,
+          6.0
+        ],
+        [
+          10.0,
+          5.4
+        ],
+        [
+          14.3,
+          10.4
+        ],
+        [
+          12.1,
+          7.6
+        ],
+        [
+          10.1,
+          7.9
+        ],
+        [
+          10.8,
+          3.8
+        ],
+        [
+          36.3,
+          17.3
+        ],
+        [
+          15.9,
+          7.1
+        ],
+        [
+          7.1,
+          4.3
+        ],
+        [
+          10.2,
+          6.1
+        ],
+        [
+          21.6,
+          19.1
+        ],
+        [
+          6.9,
+          6.4
+        ],
+        [
+          5.7,
+          5.3
+        ],
+        [
+          7.8,
+          8.3
+        ],
+        [
+          75.0,
+          75.0
+        ]
+      ],
+      "change_flags": [
+        "decrease_beyond_repeatability",
+        "decrease_beyond_repeatability",
+        "decrease_beyond_repeatability",
+        "decrease_beyond_repeatability",
+        "decrease_beyond_repeatability",
+        "decrease_beyond_repeatability",
+        "decrease_beyond_repeatability",
+        "decrease_beyond_repeatability",
+        "decrease_beyond_repeatability",
+        "decrease_beyond_repeatability",
+        "decrease_beyond_repeatability",
+        "within_repeatability_limit",
+        "within_repeatability_limit",
+        "within_repeatability_limit",
+        "within_repeatability_limit"
+      ]
+    },
+    {
+      "published_condition": "Autoimmune hepatitis",
+      "source": "https://scielo.pt/scielo.php?pid=S2341-45452023000800023&script=sci_arttext",
+      "source_location": "Single case, one month and one year after biochemical remission",
+      "published_pairs": 1,
+      "generic_change_alerts": 1,
+      "stiffness_pairs_kpa": [
+        [
+          20.2,
+          15.1
+        ]
+      ],
+      "change_flags": [
+        "decrease_beyond_repeatability"
+      ]
+    },
+    {
+      "published_condition": "Cardiac-related liver congestion",
+      "source": "https://doi.org/10.1186/s13019-026-04361-w",
+      "source_location": "Single case, before surgery for constrictive pericarditis and at follow-up",
+      "published_pairs": 1,
+      "generic_change_alerts": 1,
+      "stiffness_pairs_kpa": [
+        [
+          19.7,
+          5.7
+        ]
+      ],
+      "change_flags": [
+        "decrease_beyond_repeatability"
+      ]
+    }
+  ]
+}

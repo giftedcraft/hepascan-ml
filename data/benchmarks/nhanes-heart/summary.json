@@ -1,0 +1,101 @@
+{
+  "target": "Self-reported history of being told by a health professional of congestive heart failure",
+  "analysis": "Unweighted, cross-sectional research comparison in adults with complete exams",
+  "train": {
+    "release": "2017\u20132018",
+    "count": 4501,
+    "yes": 111
+  },
+  "test": {
+    "release": "August 2021\u2013August 2023",
+    "count": 5270,
+    "yes": 150
+  },
+  "stiffness_only": {
+    "holdout_roc_auc": 0.6633580729166667,
+    "holdout_brier": 0.027399569420824225,
+    "research_fit": {
+      "fields": [
+        "log_kpa"
+      ],
+      "training_mean": [
+        1.6483923691821853
+      ],
+      "training_sd": [
+        0.40407957743291145
+      ],
+      "intercept": -3.7412689951837583,
+      "coefficients": [
+        0.3340199095504896
+      ]
+    }
+  },
+  "age_only_research_comparator": {
+    "holdout_roc_auc": 0.7374283854166667,
+    "holdout_brier": 0.02720021484785085,
+    "research_fit": {
+      "fields": [
+        "RIDAGEYR"
+      ],
+      "training_mean": [
+        50.94956676294157
+      ],
+      "training_sd": [
+        17.373336651501226
+      ],
+      "intercept": -4.26001634730259,
+      "coefficients": [
+        1.1778699505469794
+      ]
+    }
+  },
+  "age_and_stiffness_research_comparator": {
+    "holdout_roc_auc": 0.7719817708333333,
+    "holdout_brier": 0.02693906331658141,
+    "research_fit": {
+      "fields": [
+        "RIDAGEYR",
+        "log_kpa"
+      ],
+      "training_mean": [
+        50.94956676294157,
+        1.6483923691821853
+      ],
+      "training_sd": [
+        17.373336651501226,
+        0.40407957743291145
+      ],
+      "intercept": -4.307552885635473,
+      "coefficients": [
+        1.1563649412220591,
+        0.26746971754053356
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/LUX_J.xpt",
+      "sha256": "e6d79981c74d822b8e619ef47f327b85767a48796d636288278e68e4a46ef848"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.xpt",
+      "sha256": "79c50c805a377fcd61d44fae8b86a16af0a5741f8b1aeebda918d7d743c68f98"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.xpt",
+      "sha256": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/LUX_L.xpt",
+      "sha256": "40e49c5f1b58054e4787cd59cdeb224cd7658784b760274c3449bd4c1eb64c34"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/MCQ_L.xpt",
+      "sha256": "0889bb3eaa5adedf1a11c4af2d4776fc4c4c3cfdeea24fcedb77c4636b478f61"
+    },
+    {
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt",
+      "sha256": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23"
+    }
+  ]
+}

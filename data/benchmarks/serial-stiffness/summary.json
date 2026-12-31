@@ -1,0 +1,118 @@
+{
+  "labels": [
+    "stable",
+    "temporary_increase",
+    "sustained_increase"
+  ],
+  "train_complete": 26,
+  "test_complete": 15,
+  "model": {
+    "mean": [
+      15.909248341013713,
+      3.006208884329706,
+      1.9884808762626796
+    ],
+    "scale": [
+      5.352729154337118,
+      2.123772753945433,
+      2.5432070002607454
+    ],
+    "coefficients": [
+      [
+        -0.6859072681036589,
+        -0.06212092833936835,
+        0.7480281964430275
+      ],
+      [
+        0.18962127191087827,
+        -0.12616502337241883,
+        -0.0634562485384595
+      ],
+      [
+        -1.307788381562134,
+        0.7066693064017165,
+        0.6011190751604173
+      ],
+      [
+        -0.33307334623190976,
+        -1.0597278550637974,
+        1.392801201295707
+      ]
+    ]
+  },
+  "held_out": {
+    "fixed_rule_2_kpa": {
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ],
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "sustained_increases_found": 10,
+      "false_sustained_increases": 0
+    },
+    "train_tuned_rule": {
+      "confusion_matrix": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ],
+      "accuracy": 0.9333333333333333,
+      "balanced_accuracy": 0.8888888888888888,
+      "sustained_increases_found": 10,
+      "false_sustained_increases": 0,
+      "limit_kpa": 0.5
+    },
+    "stiffness_only_ml": {
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ],
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "sustained_increases_found": 10,
+      "false_sustained_increases": 0
+    }
+  },
+  "train_series": 72,
+  "test_series": 45,
+  "test_backend": "bandlimited"
+}

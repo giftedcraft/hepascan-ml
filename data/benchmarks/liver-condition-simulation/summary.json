@@ -1,0 +1,128 @@
+{
+  "hepatitis-b-flare": {
+    "before": {
+      "nominal_kpa": 16.8,
+      "effective_reference_kpa": 17.870712286816847,
+      "estimated_kpa": 17.525820044552162,
+      "retake_reason": null,
+      "source_scenario": {
+        "scenario": "hepatitis-b-flare",
+        "visit": "before",
+        "published_visit": "during severe flare",
+        "source": "https://doi.org/10.1007/s12072-010-9189-z",
+        "source_location": "Results, 3\u20136 month follow-up",
+        "statistic": "cohort median",
+        "published_stiffness_kpa": 16.8,
+        "scope": "Published stiffness used as a nominal RF simulation input. No diagnostic label is generated."
+      },
+      "fat_acoustic_effect": null
+    },
+    "after": {
+      "nominal_kpa": 7.9,
+      "effective_reference_kpa": 8.40348970630078,
+      "estimated_kpa": 8.32278926594825,
+      "retake_reason": null,
+      "source_scenario": {
+        "scenario": "hepatitis-b-flare",
+        "visit": "after",
+        "published_visit": "3\u20136 months after flare",
+        "source": "https://doi.org/10.1007/s12072-010-9189-z",
+        "source_location": "Results, 3\u20136 month follow-up",
+        "statistic": "cohort median",
+        "published_stiffness_kpa": 7.9,
+        "scope": "Published stiffness used as a nominal RF simulation input. No diagnostic label is generated."
+      },
+      "fat_acoustic_effect": null
+    }
+  },
+  "bile-duct-obstruction": {
+    "before": {
+      "nominal_kpa": 15.6,
+      "effective_reference_kpa": 16.594232837758536,
+      "estimated_kpa": 16.265133766560012,
+      "retake_reason": null,
+      "source_scenario": {
+        "scenario": "bile-duct-obstruction",
+        "visit": "before",
+        "published_visit": "before common bile duct stone extraction",
+        "source": "https://doi.org/10.1002/hep.22577",
+        "source_location": "Table 1, case 1",
+        "statistic": "published single case",
+        "published_stiffness_kpa": 15.6,
+        "scope": "Published stiffness used as a nominal RF simulation input. No diagnostic label is generated."
+      },
+      "fat_acoustic_effect": null
+    },
+    "after": {
+      "nominal_kpa": 6.0,
+      "effective_reference_kpa": 6.382397245291736,
+      "estimated_kpa": 6.2604967727531715,
+      "retake_reason": null,
+      "source_scenario": {
+        "scenario": "bile-duct-obstruction",
+        "visit": "after",
+        "published_visit": "three days after extraction",
+        "source": "https://doi.org/10.1002/hep.22577",
+        "source_location": "Table 1, case 1",
+        "statistic": "published single case",
+        "published_stiffness_kpa": 6.0,
+        "scope": "Published stiffness used as a nominal RF simulation input. No diagnostic label is generated."
+      },
+      "fat_acoustic_effect": null
+    }
+  },
+  "hepatic-congestion": {
+    "before": {
+      "nominal_kpa": 12.2,
+      "effective_reference_kpa": 12.977541065426532,
+      "estimated_kpa": 12.603461306433882,
+      "retake_reason": null,
+      "source_scenario": {
+        "scenario": "hepatic-congestion",
+        "visit": "before",
+        "published_visit": "admission with acute decompensated heart failure",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/30721735/",
+        "source_location": "Results, admission and discharge",
+        "statistic": "cohort median",
+        "published_stiffness_kpa": 12.2,
+        "scope": "Published stiffness used as a nominal RF simulation input. No diagnostic label is generated."
+      },
+      "fat_acoustic_effect": null
+    },
+    "after": {
+      "nominal_kpa": 8.7,
+      "effective_reference_kpa": 9.254476005672998,
+      "estimated_kpa": 9.149790219668347,
+      "retake_reason": null,
+      "source_scenario": {
+        "scenario": "hepatic-congestion",
+        "visit": "after",
+        "published_visit": "hospital discharge",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/30721735/",
+        "source_location": "Results, admission and discharge",
+        "statistic": "cohort median",
+        "published_stiffness_kpa": 8.7,
+        "scope": "Published stiffness used as a nominal RF simulation input. No diagnostic label is generated."
+      },
+      "fat_acoustic_effect": null
+    }
+  },
+  "fat-acoustic-effect": {
+    "before": {
+      "nominal_kpa": 12.0,
+      "effective_reference_kpa": 12.773793250817434,
+      "estimated_kpa": 12.305204481128868,
+      "retake_reason": null,
+      "source_scenario": null,
+      "fat_acoustic_effect": 0.0
+    },
+    "after": {
+      "nominal_kpa": 12.0,
+      "effective_reference_kpa": 12.738433376432937,
+      "estimated_kpa": null,
+      "retake_reason": "Spectral evidence is concentrated at too few depths.",
+      "source_scenario": null,
+      "fat_acoustic_effect": 1.0
+    }
+  }
+}

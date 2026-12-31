@@ -1,0 +1,92 @@
+{
+  "tips-immediate": {
+    "before": {
+      "scenario": "tips-immediate",
+      "visit": "before",
+      "source": "https://doi.org/10.1152/ajpgi.00239.2017",
+      "source_location": "Table 1, TIPS cohort",
+      "cohort_size": 14,
+      "published_mean_stiffness_kpa": 53.1,
+      "published_pressure_measure": "hepatic venous pressure gradient (HVPG)",
+      "published_mean_pressure_gradient_mmhg": 19.5,
+      "scope": "Cohort means used as nominal simulation inputs. Pressure is metadata only.",
+      "effective_reference_kpa": 56.48421562083192,
+      "estimated_kpa": 54.87778273266516,
+      "retake_reason": null
+    },
+    "after": {
+      "scenario": "tips-immediate",
+      "visit": "after",
+      "source": "https://doi.org/10.1152/ajpgi.00239.2017",
+      "source_location": "Table 1, TIPS cohort",
+      "cohort_size": 14,
+      "published_mean_stiffness_kpa": 43.8,
+      "published_pressure_measure": "hepatic venous pressure gradient (HVPG)",
+      "published_mean_pressure_gradient_mmhg": 6.3,
+      "scope": "Cohort means used as nominal simulation inputs. Pressure is metadata only.",
+      "effective_reference_kpa": 46.59149989062969,
+      "estimated_kpa": 45.03546609298962,
+      "retake_reason": null
+    }
+  },
+  "tips-early": {
+    "before": {
+      "scenario": "tips-early",
+      "visit": "before",
+      "source": "https://www.wjgnet.com/1948-9366/full/v18/i5/118030.htm",
+      "source_location": "Results, Figures 2\u20133",
+      "cohort_size": 39,
+      "published_mean_stiffness_kpa": 27.6,
+      "published_pressure_measure": "portocaval pressure gradient (PPG)",
+      "published_mean_pressure_gradient_mmhg": 17.6,
+      "scope": "Cohort means used as nominal simulation inputs. Pressure is metadata only.",
+      "effective_reference_kpa": 29.359027328341952,
+      "estimated_kpa": 28.19168322345338,
+      "retake_reason": null
+    },
+    "after": {
+      "scenario": "tips-early",
+      "visit": "after",
+      "source": "https://www.wjgnet.com/1948-9366/full/v18/i5/118030.htm",
+      "source_location": "Results, Figures 2\u20133",
+      "cohort_size": 39,
+      "published_mean_stiffness_kpa": 24.4,
+      "published_pressure_measure": "portocaval pressure gradient (PPG)",
+      "published_mean_pressure_gradient_mmhg": 7.0,
+      "scope": "Cohort means used as nominal simulation inputs. Pressure is metadata only.",
+      "effective_reference_kpa": 25.955082130853032,
+      "estimated_kpa": 24.92776141796213,
+      "retake_reason": null
+    }
+  },
+  "variceal-ligation": {
+    "before": {
+      "scenario": "variceal-ligation",
+      "visit": "before",
+      "source": "https://doi.org/10.1152/ajpgi.00239.2017",
+      "source_location": "Table 1, ligation cohort",
+      "cohort_size": 11,
+      "published_mean_stiffness_kpa": 40.3,
+      "published_pressure_measure": null,
+      "published_mean_pressure_gradient_mmhg": null,
+      "scope": "Cohort means used as nominal simulation inputs. Pressure is metadata only.",
+      "effective_reference_kpa": 42.86843483087619,
+      "estimated_kpa": 41.353657695911494,
+      "retake_reason": null
+    },
+    "after": {
+      "scenario": "variceal-ligation",
+      "visit": "after",
+      "source": "https://doi.org/10.1152/ajpgi.00239.2017",
+      "source_location": "Table 1, ligation cohort",
+      "cohort_size": 11,
+      "published_mean_stiffness_kpa": 56.0,
+      "published_pressure_measure": null,
+      "published_mean_pressure_gradient_mmhg": null,
+      "scope": "Cohort means used as nominal simulation inputs. Pressure is metadata only.",
+      "effective_reference_kpa": 59.569040956056135,
+      "estimated_kpa": 57.86648593976153,
+      "retake_reason": null
+    }
+  }
+}

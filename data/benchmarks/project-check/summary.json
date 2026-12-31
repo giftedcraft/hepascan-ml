@@ -1,0 +1,40 @@
+{
+  "replayed_captures": [
+    "data\\benchmarks\\portal-simulation\\tips-early-after.npz",
+    "data\\benchmarks\\portal-simulation\\tips-early-before.npz",
+    "data\\benchmarks\\portal-simulation\\tips-immediate-after.npz",
+    "data\\benchmarks\\portal-simulation\\tips-immediate-before.npz",
+    "data\\benchmarks\\portal-simulation\\variceal-ligation-after.npz",
+    "data\\benchmarks\\portal-simulation\\variceal-ligation-before.npz",
+    "data\\benchmarks\\liver-condition-simulation\\bile-duct-obstruction-after.npz",
+    "data\\benchmarks\\liver-condition-simulation\\bile-duct-obstruction-before.npz",
+    "data\\benchmarks\\liver-condition-simulation\\fat-acoustic-effect-after.npz",
+    "data\\benchmarks\\liver-condition-simulation\\fat-acoustic-effect-before.npz",
+    "data\\benchmarks\\liver-condition-simulation\\hepatic-congestion-after.npz",
+    "data\\benchmarks\\liver-condition-simulation\\hepatic-congestion-before.npz",
+    "data\\benchmarks\\liver-condition-simulation\\hepatitis-b-flare-after.npz",
+    "data\\benchmarks\\liver-condition-simulation\\hepatitis-b-flare-before.npz"
+  ],
+  "models": [
+    {
+      "path": "hosa_depth_weights.joblib",
+      "version": 2,
+      "status": "estimated"
+    },
+    {
+      "path": "data\\benchmarks\\portal-stiffness-retraining\\candidate_depth_weights.joblib",
+      "version": 2,
+      "status": "estimated"
+    },
+    {
+      "path": "data\\benchmarks\\liver-condition-retraining\\candidate_depth_weights.joblib",
+      "version": 2,
+      "status": "estimated"
+    }
+  ],
+  "checks": [
+    "Real CLI quality reports round-trip into the trend command",
+    "No-shear simulation returns a retake",
+    "Published research demo preserves both cohort counts and includes the advanced liver disease flag"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "scope": "Descriptive check of published clinical readings. No diagnostic classifier evaluation.",
+  "biopsied_hepatitis_b_flare": {
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2978896/pdf/#page=5",
+    "source_location": "Table 4",
+    "pairs": [
+      {
+        "stiffness_kpa": 14.3,
+        "modified_ishak_fibrosis_stage": 1
+      },
+      {
+        "stiffness_kpa": 6.9,
+        "modified_ishak_fibrosis_stage": 2
+      },
+      {
+        "stiffness_kpa": 8.8,
+        "modified_ishak_fibrosis_stage": 1
+      },
+      {
+        "stiffness_kpa": 20.4,
+        "modified_ishak_fibrosis_stage": 3
+      },
+      {
+        "stiffness_kpa": 34.3,
+        "modified_ishak_fibrosis_stage": 1
+      }
+    ],
+    "stage_1_range_kpa": [
+      8.8,
+      34.3
+    ],
+    "highest_stage_observed": 3,
+    "highest_stage_reading_kpa": 20.4,
+    "stage_1_readings_above_highest_stage_reading": 1
+  },
+  "bile_duct_obstruction_case": {
+    "before_kpa": 14.3,
+    "after_kpa": 10.4,
+    "follow_up_days": 12,
+    "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/hep.22577",
+    "source_location": "Table 1, published case 3",
+    "fibrosis_reference": "No signs of cirrhosis reported. Biopsy stage unavailable."
+  },
+  "same_published_kpa_in_both_clinical_contexts": true,
+  "clinical_model_comparison": "Unavailable. The reports contain clinical kPa values rather than compatible raw RF, and do not form an independently staged comparison cohort for all conditions."
+}

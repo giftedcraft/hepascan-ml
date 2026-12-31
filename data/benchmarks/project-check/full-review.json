@@ -1,0 +1,52 @@
+{
+  "python_modules_compiled_and_imported": 32,
+  "reproduced_rf_captures": [
+    "data\\benchmarks\\portal-simulation\\tips-early-after.npz",
+    "data\\benchmarks\\portal-simulation\\tips-early-before.npz",
+    "data\\benchmarks\\portal-simulation\\tips-immediate-after.npz",
+    "data\\benchmarks\\portal-simulation\\tips-immediate-before.npz",
+    "data\\benchmarks\\portal-simulation\\variceal-ligation-after.npz",
+    "data\\benchmarks\\portal-simulation\\variceal-ligation-before.npz",
+    "data\\benchmarks\\liver-condition-simulation\\bile-duct-obstruction-after.npz",
+    "data\\benchmarks\\liver-condition-simulation\\bile-duct-obstruction-before.npz",
+    "data\\benchmarks\\liver-condition-simulation\\fat-acoustic-effect-after.npz",
+    "data\\benchmarks\\liver-condition-simulation\\fat-acoustic-effect-before.npz",
+    "data\\benchmarks\\liver-condition-simulation\\hepatic-congestion-after.npz",
+    "data\\benchmarks\\liver-condition-simulation\\hepatic-congestion-before.npz",
+    "data\\benchmarks\\liver-condition-simulation\\hepatitis-b-flare-after.npz",
+    "data\\benchmarks\\liver-condition-simulation\\hepatitis-b-flare-before.npz"
+  ],
+  "negative_control": {
+    "status": "retake",
+    "stiffness_kpa": null,
+    "shear_speed_m_s": null,
+    "raw_shear_speed_m_s": null,
+    "phase_error_rad": null,
+    "depth_span_mm": null,
+    "reason": "Too little motion energy in the drive band.",
+    "waveform_coherence": null,
+    "phase_speed_m_s": null,
+    "spectral_coherence": null,
+    "spectral_margin": null,
+    "spectral_frequencies": 0,
+    "spectral_consensus_used": false
+  },
+  "clinical_demo_verified": true,
+  "unit_tests_passed": 31,
+  "current_depth_weight_files_verified": 4,
+  "archived_classifier": {
+    "loads_with_scikit_learn": "1.9.0",
+    "active_pipeline": false
+  },
+  "benchmark_replays": [
+    "procedural",
+    "ircad"
+  ],
+  "checks_additional": [
+    "Fresh bandlimited training, staged model save, measurement and trend succeeded",
+    "Mixed calibration settings rejected in a trend",
+    "Cached NHANES sources and held-out AUCs reproduced",
+    "Stored JSON, JSONL, and ZIP-based artifacts parsed or passed CRC checks",
+    "Pyflakes and pip dependency checks passed"
+  ]
+}

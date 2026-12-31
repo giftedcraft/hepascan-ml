@@ -1,0 +1,89 @@
+{
+  "analysis": "Reanalysis of publicly reported cohort counts measured with clinical elastography",
+  "flag_stiffness_at_or_above_kpa": 25,
+  "reference_hvpg_at_or_above_mmhg": 10,
+  "scope": "Cohort results apply to the single-reading rule on clinical elastography.",
+  "cohorts": [
+    {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8569849/",
+      "cohort": "Suspected compensated advanced chronic liver disease",
+      "patients": 76,
+      "readings_at_or_above_threshold": 29,
+      "reference_confirmed_cases": 40,
+      "true_positive": 25,
+      "false_positive": 4,
+      "true_negative": 32,
+      "false_negative": 15,
+      "sensitivity": 0.625,
+      "specificity": 0.8888888888888888,
+      "positive_predictive_value": 0.8620689655172413,
+      "negative_predictive_value": 0.6808510638297872,
+      "wilson_95_percent_intervals": {
+        "sensitivity": [
+          0.4703243913730111,
+          0.7577702083276672
+        ],
+        "specificity": [
+          0.7468519140963514,
+          0.9559335969968434
+        ],
+        "positive_predictive_value": [
+          0.6944100627964798,
+          0.9450256003588804
+        ],
+        "negative_predictive_value": [
+          0.5383265689689715,
+          0.7960462125036255
+        ]
+      }
+    },
+    {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696973/",
+      "cohort": "Compensated advanced chronic liver disease with hepatocellular carcinoma",
+      "patients": 164,
+      "readings_at_or_above_threshold": 63,
+      "reference_confirmed_cases": 76,
+      "true_positive": 47,
+      "false_positive": 16,
+      "true_negative": 72,
+      "false_negative": 29,
+      "sensitivity": 0.618421052631579,
+      "specificity": 0.8181818181818182,
+      "positive_predictive_value": 0.746031746031746,
+      "negative_predictive_value": 0.7128712871287128,
+      "wilson_95_percent_intervals": {
+        "sensitivity": [
+          0.5060175500135465,
+          0.7194292324710262
+        ],
+        "specificity": [
+          0.7248774097917624,
+          0.8848690023305791
+        ],
+        "positive_predictive_value": [
+          0.6265881256339354,
+          0.8371958872667884
+        ],
+        "negative_predictive_value": [
+          0.6181195096913986,
+          0.7920235814452964
+        ]
+      }
+    }
+  ],
+  "published_case_example": {
+    "clinical_stiffness_kpa": 28,
+    "threshold_kpa": 25,
+    "flagged": true,
+    "research_result": "Possible portal hypertension",
+    "advanced_liver_disease": {
+      "pattern": "highly_suggestive",
+      "scope": "Clinical VCTE stiffness pattern for compensated advanced chronic liver disease in adults with known chronic liver disease.",
+      "source": "https://www.journal-of-hepatology.eu/article/S0168-8278%2826%2902778-9/fulltext"
+    },
+    "portal_flag_scope": "The threshold applies in selected compensated advanced chronic liver disease populations. Stiffness alone cannot establish eligibility.",
+    "scope": "Published clinical elastography research rule. Validation on HOSA is pending.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12968692/",
+    "reference_available": "The report describes endoscopic signs. Catheter pressure was unavailable."
+  }
+}

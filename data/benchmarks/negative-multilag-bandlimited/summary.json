@@ -1,0 +1,96 @@
+{
+  "completed": 28,
+  "planned": 28,
+  "groups": {
+    "all": {
+      "waveform-ml": {
+        "attempts": 28,
+        "false_readings": 0
+      },
+      "spectral": {
+        "attempts": 28,
+        "false_readings": 0
+      },
+      "spectral-consensus": {
+        "attempts": 28,
+        "false_readings": 0
+      },
+      "spectral-multilag": {
+        "attempts": 28,
+        "false_readings": 0
+      }
+    },
+    "clean": {
+      "waveform-ml": {
+        "attempts": 7,
+        "false_readings": 0
+      },
+      "spectral": {
+        "attempts": 7,
+        "false_readings": 0
+      },
+      "spectral-consensus": {
+        "attempts": 7,
+        "false_readings": 0
+      },
+      "spectral-multilag": {
+        "attempts": 7,
+        "false_readings": 0
+      }
+    },
+    "probe-vibration": {
+      "waveform-ml": {
+        "attempts": 7,
+        "false_readings": 0
+      },
+      "spectral": {
+        "attempts": 7,
+        "false_readings": 0
+      },
+      "spectral-consensus": {
+        "attempts": 7,
+        "false_readings": 0
+      },
+      "spectral-multilag": {
+        "attempts": 7,
+        "false_readings": 0
+      }
+    },
+    "motion": {
+      "waveform-ml": {
+        "attempts": 7,
+        "false_readings": 0
+      },
+      "spectral": {
+        "attempts": 7,
+        "false_readings": 0
+      },
+      "spectral-consensus": {
+        "attempts": 7,
+        "false_readings": 0
+      },
+      "spectral-multilag": {
+        "attempts": 7,
+        "false_readings": 0
+      }
+    },
+    "probe-vibration+reverberation": {
+      "waveform-ml": {
+        "attempts": 7,
+        "false_readings": 0
+      },
+      "spectral": {
+        "attempts": 7,
+        "false_readings": 0
+      },
+      "spectral-consensus": {
+        "attempts": 7,
+        "false_readings": 0
+      },
+      "spectral-multilag": {
+        "attempts": 7,
+        "false_readings": 0
+      }
+    }
+  }
+}

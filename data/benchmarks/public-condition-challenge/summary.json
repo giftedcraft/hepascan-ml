@@ -1,0 +1,640 @@
+{
+  "scope": "Exploratory comparison on published patients with known conditions before and after treatment or recovery. No screening cohort or common acquisition protocol.",
+  "method": "Assign the closest of the three published preset profiles using Euclidean distance. Only stiffness enters the rule.",
+  "reference_profiles": {
+    "hepatitis": {
+      "preset": "hepatitis-b-flare",
+      "stiffness_kpa": [
+        16.8,
+        7.9
+      ],
+      "source": "https://doi.org/10.1007/s12072-010-9189-z",
+      "statistic": "cohort median"
+    },
+    "bile_duct_obstruction": {
+      "preset": "bile-duct-obstruction",
+      "stiffness_kpa": [
+        15.6,
+        6.0
+      ],
+      "source": "https://doi.org/10.1002/hep.22577",
+      "statistic": "published single case"
+    },
+    "hepatic_congestion": {
+      "preset": "hepatic-congestion",
+      "stiffness_kpa": [
+        12.2,
+        8.7
+      ],
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30721735/",
+      "statistic": "cohort median"
+    }
+  },
+  "test_cases": 32,
+  "correct_by_method": {
+    "baseline_only": 2,
+    "change_only": 4,
+    "both_readings": 2
+  },
+  "confusion_matrices_actual_then_predicted": {
+    "baseline_only": {
+      "hepatitis": {
+        "hepatitis": 2,
+        "bile_duct_obstruction": 4,
+        "hepatic_congestion": 12
+      },
+      "bile_duct_obstruction": {
+        "hepatitis": 1,
+        "bile_duct_obstruction": 0,
+        "hepatic_congestion": 11
+      },
+      "hepatic_congestion": {
+        "hepatitis": 2,
+        "bile_duct_obstruction": 0,
+        "hepatic_congestion": 0
+      }
+    },
+    "change_only": {
+      "hepatitis": {
+        "hepatitis": 3,
+        "bile_duct_obstruction": 3,
+        "hepatic_congestion": 12
+      },
+      "bile_duct_obstruction": {
+        "hepatitis": 0,
+        "bile_duct_obstruction": 1,
+        "hepatic_congestion": 11
+      },
+      "hepatic_congestion": {
+        "hepatitis": 0,
+        "bile_duct_obstruction": 2,
+        "hepatic_congestion": 0
+      }
+    },
+    "both_readings": {
+      "hepatitis": {
+        "hepatitis": 2,
+        "bile_duct_obstruction": 4,
+        "hepatic_congestion": 12
+      },
+      "bile_duct_obstruction": {
+        "hepatitis": 1,
+        "bile_duct_obstruction": 0,
+        "hepatic_congestion": 11
+      },
+      "hepatic_congestion": {
+        "hepatitis": 2,
+        "bile_duct_obstruction": 0,
+        "hepatic_congestion": 0
+      }
+    }
+  },
+  "closest_pair_from_different_groups": [
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 14,
+      "stiffness_kpa": [
+        11.4,
+        6.1
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "bile_duct_obstruction",
+      "published_diagnosis": "Bile duct stones",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212780/",
+      "location": "Table 1, before and after stone removal",
+      "published_row_or_case": 5,
+      "stiffness_kpa": [
+        11.2,
+        5.9
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    }
+  ],
+  "records": [
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 1,
+      "stiffness_kpa": [
+        10.1,
+        4.8
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 2,
+      "stiffness_kpa": [
+        8.8,
+        4.9
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 3,
+      "stiffness_kpa": [
+        9.8,
+        5.4
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 4,
+      "stiffness_kpa": [
+        12.6,
+        6.5
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 5,
+      "stiffness_kpa": [
+        8.8,
+        5.5
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 6,
+      "stiffness_kpa": [
+        7.2,
+        4.2
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 7,
+      "stiffness_kpa": [
+        10.4,
+        6.9
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 8,
+      "stiffness_kpa": [
+        15.3,
+        6.8
+      ],
+      "predictions": {
+        "baseline_only": "bile_duct_obstruction",
+        "change_only": "hepatitis",
+        "both_readings": "bile_duct_obstruction"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 9,
+      "stiffness_kpa": [
+        8.8,
+        5.4
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 10,
+      "stiffness_kpa": [
+        8.5,
+        6.1
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 11,
+      "stiffness_kpa": [
+        10.2,
+        6.5
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 12,
+      "stiffness_kpa": [
+        14.0,
+        6.4
+      ],
+      "predictions": {
+        "baseline_only": "bile_duct_obstruction",
+        "change_only": "hepatitis",
+        "both_readings": "bile_duct_obstruction"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 13,
+      "stiffness_kpa": [
+        15.3,
+        6.0
+      ],
+      "predictions": {
+        "baseline_only": "bile_duct_obstruction",
+        "change_only": "bile_duct_obstruction",
+        "both_readings": "bile_duct_obstruction"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 14,
+      "stiffness_kpa": [
+        11.4,
+        6.1
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 15,
+      "stiffness_kpa": [
+        31.0,
+        10.0
+      ],
+      "predictions": {
+        "baseline_only": "hepatitis",
+        "change_only": "bile_duct_obstruction",
+        "both_readings": "hepatitis"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 16,
+      "stiffness_kpa": [
+        21.3,
+        6.5
+      ],
+      "predictions": {
+        "baseline_only": "hepatitis",
+        "change_only": "bile_duct_obstruction",
+        "both_readings": "hepatitis"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 17,
+      "stiffness_kpa": [
+        14.4,
+        6.5
+      ],
+      "predictions": {
+        "baseline_only": "bile_duct_obstruction",
+        "change_only": "hepatitis",
+        "both_readings": "bile_duct_obstruction"
+      }
+    },
+    {
+      "group": "hepatitis",
+      "published_diagnosis": "Acute viral hepatitis A, B, or C",
+      "source": "https://doi.org/10.1002/hep.22007",
+      "location": "Table 2, first and last reported visits",
+      "published_row_or_case": 18,
+      "stiffness_kpa": [
+        9.9,
+        6.2
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "bile_duct_obstruction",
+      "published_diagnosis": "Bile duct stones",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212780/",
+      "location": "Table 1, before and after stone removal",
+      "published_row_or_case": 1,
+      "stiffness_kpa": [
+        7.1,
+        5.5
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "bile_duct_obstruction",
+      "published_diagnosis": "Bile duct stones",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212780/",
+      "location": "Table 1, before and after stone removal",
+      "published_row_or_case": 2,
+      "stiffness_kpa": [
+        6.2,
+        4.4
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "bile_duct_obstruction",
+      "published_diagnosis": "Bile duct stones",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212780/",
+      "location": "Table 1, before and after stone removal",
+      "published_row_or_case": 3,
+      "stiffness_kpa": [
+        9.1,
+        5.8
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "bile_duct_obstruction",
+      "published_diagnosis": "Bile duct stones",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212780/",
+      "location": "Table 1, before and after stone removal",
+      "published_row_or_case": 4,
+      "stiffness_kpa": [
+        18.1,
+        7.2
+      ],
+      "predictions": {
+        "baseline_only": "hepatitis",
+        "change_only": "bile_duct_obstruction",
+        "both_readings": "hepatitis"
+      }
+    },
+    {
+      "group": "bile_duct_obstruction",
+      "published_diagnosis": "Bile duct stones",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212780/",
+      "location": "Table 1, before and after stone removal",
+      "published_row_or_case": 5,
+      "stiffness_kpa": [
+        11.2,
+        5.9
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "bile_duct_obstruction",
+      "published_diagnosis": "Bile duct stones",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212780/",
+      "location": "Table 1, before and after stone removal",
+      "published_row_or_case": 6,
+      "stiffness_kpa": [
+        8.1,
+        4.9
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "bile_duct_obstruction",
+      "published_diagnosis": "Bile duct stones",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212780/",
+      "location": "Table 1, before and after stone removal",
+      "published_row_or_case": 7,
+      "stiffness_kpa": [
+        7.7,
+        5.1
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "bile_duct_obstruction",
+      "published_diagnosis": "Bile duct stones",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212780/",
+      "location": "Table 1, before and after stone removal",
+      "published_row_or_case": 8,
+      "stiffness_kpa": [
+        6.9,
+        5.3
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "bile_duct_obstruction",
+      "published_diagnosis": "Bile duct stones",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212780/",
+      "location": "Table 1, before and after stone removal",
+      "published_row_or_case": 9,
+      "stiffness_kpa": [
+        7.4,
+        6.7
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "bile_duct_obstruction",
+      "published_diagnosis": "Bile duct stones",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212780/",
+      "location": "Table 1, before and after stone removal",
+      "published_row_or_case": 10,
+      "stiffness_kpa": [
+        6.3,
+        4.6
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "bile_duct_obstruction",
+      "published_diagnosis": "Bile duct stones",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212780/",
+      "location": "Table 1, before and after stone removal",
+      "published_row_or_case": 11,
+      "stiffness_kpa": [
+        6.4,
+        3.9
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "bile_duct_obstruction",
+      "published_diagnosis": "Bile duct stones",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3212780/",
+      "location": "Table 1, before and after stone removal",
+      "published_row_or_case": 12,
+      "stiffness_kpa": [
+        12.4,
+        8.1
+      ],
+      "predictions": {
+        "baseline_only": "hepatic_congestion",
+        "change_only": "hepatic_congestion",
+        "both_readings": "hepatic_congestion"
+      }
+    },
+    {
+      "group": "hepatic_congestion",
+      "published_diagnosis": "Constrictive pericarditis with right-sided heart failure",
+      "source": "https://doi.org/10.1186/s13019-026-04361-w",
+      "location": "Before surgery and at 19-month follow-up",
+      "published_row_or_case": 1,
+      "stiffness_kpa": [
+        19.7,
+        5.7
+      ],
+      "predictions": {
+        "baseline_only": "hepatitis",
+        "change_only": "bile_duct_obstruction",
+        "both_readings": "hepatitis"
+      }
+    },
+    {
+      "group": "hepatic_congestion",
+      "published_diagnosis": "Hepatic venous outflow obstruction (Budd\u2013Chiari syndrome)",
+      "source": "https://www.jstage.jst.go.jp/article/kanzo/59/10/59_563/_article/-char/en",
+      "location": "Before angioplasty and at four-month follow-up",
+      "published_row_or_case": 1,
+      "stiffness_kpa": [
+        66.4,
+        10.4
+      ],
+      "predictions": {
+        "baseline_only": "hepatitis",
+        "change_only": "bile_duct_obstruction",
+        "both_readings": "hepatitis"
+      }
+    }
+  ]
+}

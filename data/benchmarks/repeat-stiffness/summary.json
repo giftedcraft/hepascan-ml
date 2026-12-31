@@ -1,0 +1,19 @@
+{
+  "train_pairs": 60,
+  "test_pairs": 24,
+  "train_complete_pairs": 46,
+  "test_complete_pairs": 18,
+  "test_retake_pairs": 6,
+  "learned_change_scale": 0.877635797485529,
+  "no_change_complete_test_pairs": 6,
+  "evaluation": {
+    "raw_difference": {
+      "change_mae_kpa": 0.7047950040883382,
+      "false_changes_over_2_kpa_on_stable_pairs": 0
+    },
+    "learned_difference": {
+      "change_mae_kpa": 0.5967689577188146,
+      "false_changes_over_2_kpa_on_stable_pairs": 0
+    }
+  }
+}
